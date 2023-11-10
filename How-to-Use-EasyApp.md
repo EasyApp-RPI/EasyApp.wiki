@@ -16,7 +16,7 @@
 #
 **At this point, all functions of EasyApp can be accessed through the extension's menu**
 
-<img src= "https://github.com/EasyApp-RPI/EasyApp/assets/67924548/556016a6-0092-43a7-98cc-6eea3e0c0292" width="300" height="300" />
+<img src= "https://github.com/EasyApp-RPI/EasyApp/assets/67924548/556016a6-0092-43a7-98cc-6eea3e0c0292" width="275" height="300" />
 
 **Autofill Page:**
 Upon being clicked, the Autofill Page button fills in all applicable fields on a webpage with information gathered from the user's resume or manual inputs.  
