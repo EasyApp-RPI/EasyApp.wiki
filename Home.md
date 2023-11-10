@@ -5,3 +5,4 @@
 3. [What Problems does EasyApp solve?](https://github.com/EasyApp-RPI/EasyApp/wiki/What-Problems-Does-EasyApp-Solve%3F)
 4. [Installation](https://github.com/EasyApp-RPI/EasyApp/wiki/Installation)
 5. [How to Contribute to EasyApp](https://github.com/EasyApp-RPI/EasyApp/wiki/How-to-Contribute-to-EasyApp)
+6. [How to Use EasyApp](https://github.com/EasyApp-RPI/EasyApp/wiki/How-to-Use-EasyApp)
