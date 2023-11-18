@@ -7,4 +7,4 @@
 5. [How to Contribute to EasyApp](https://github.com/EasyApp-RPI/EasyApp/wiki/How-to-Contribute-to-EasyApp)
 6. [How to Use EasyApp](https://github.com/EasyApp-RPI/EasyApp/wiki/How-to-Use-EasyApp)
 7. [License](https://github.com/EasyApp-RPI/EasyApp/wiki/License)
-8. [Chrome Extensions Information](https://github.com/EasyApp-RPI/EasyApp/wiki/Chrome-Extensions-Information}
+8. [Chrome Extensions Information](https://github.com/EasyApp-RPI/EasyApp/wiki/Chrome-Extensions-Information)
