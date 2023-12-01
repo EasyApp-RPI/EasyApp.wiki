@@ -8,3 +8,4 @@
 6. [How to Use EasyApp](https://github.com/EasyApp-RPI/EasyApp/wiki/How-to-Use-EasyApp)
 7. [License](https://github.com/EasyApp-RPI/EasyApp/wiki/License)
 8. [Chrome Extensions Information](https://github.com/EasyApp-RPI/EasyApp/wiki/Chrome-Extensions-Information)
+9. [History of EasyApp](https://github.com/EasyApp-RPI/EasyApp/wiki/History-of-EasyApp)
